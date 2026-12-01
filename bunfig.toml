@@ -61,6 +61,7 @@ minimumReleaseAgeExcludes = [
   "@willbooster/tree-sitter-ruby",
   "@willbooster/tree-sitter-rust",
   "@willbooster/tree-sitter-typescript",
+  "@willbooster/tree-sitter-vbnet",
   "@willbooster/tree-sitter-xml",
   "@willbooster/tree-sitter-zig",
   "@willbooster/wb",
