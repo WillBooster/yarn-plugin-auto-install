@@ -52,7 +52,7 @@
     "@willbooster/oxlint-config": "1.4.9",
     "@willbooster/wb": "24.3.4",
     "@yarnpkg/core": "4.9.3",
-    "build-ts": "21.0.40",
+    "build-ts": "21.0.41",
     "lefthook": "2.2.4",
     "oxlint": "1.95.0",
     "oxlint-tsgolint": "7.0.2009",

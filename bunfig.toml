@@ -89,6 +89,7 @@ minimumReleaseAgeExcludes = [
   "vinext-progress",
   "wbfy",
   "yarn-plugin-auto-install",
+  "cross-spawn",
   "cf",
   "miniflare",
   "workerd",
