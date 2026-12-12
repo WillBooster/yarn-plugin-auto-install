@@ -1,4 +1,15 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["github>WillBooster/willbooster-configs:renovate.jsonc"],
+  "packageRules": [
+    // 8.0.0: The override forces v8 into execa 8 and 9, which import the removed default export and call the removed _parse API, breaking release tooling; fixing those dependencies requires a patch. https://github.com/moxystudio/node-cross-spawn/releases/tag/v8.0.0
+    {
+      "enabled": false,
+      "matchDepNames": ["cross-spawn"],
+      "matchJsonata": [
+        "$matchRegexOrGlob(newVersion, '/^v?(8[.]0[.]0)$/')",
+        "newValue != currentValue and $matchRegexOrGlob(newValue, '/^[~^=<>]*v?(8[.]0[.]0)$/')",
+      ],
+    },
+  ],
 }
