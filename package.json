@@ -59,6 +59,6 @@
     "semantic-release": "26.0.1"
   },
   "overrides": {
-    "cross-spawn": "8.0.0"
+    "cross-spawn": "7.1.2"
   }
 }
