@@ -57,8 +57,5 @@
     "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "semantic-release": "26.0.2"
-  },
-  "overrides": {
-    "cross-spawn": "7.1.2"
   }
 }
