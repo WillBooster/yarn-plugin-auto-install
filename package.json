@@ -39,11 +39,11 @@
     "verify-full": "bun wb verify --full"
   },
   "devDependencies": {
-    "@semantic-release/commit-analyzer": "13.0.1",
-    "@semantic-release/exec": "7.1.0",
-    "@semantic-release/github": "12.0.11",
-    "@semantic-release/npm": "13.2.0",
-    "@semantic-release/release-notes-generator": "14.1.1",
+    "@semantic-release/commit-analyzer": "14.0.0",
+    "@semantic-release/exec": "8.0.1",
+    "@semantic-release/github": "13.0.2",
+    "@semantic-release/npm": "14.0.1",
+    "@semantic-release/release-notes-generator": "15.0.1",
     "@tsconfig/bun": "1.0.12",
     "@tsconfig/node-lts": "26.0.1",
     "@tsconfig/node-ts": "23.6.5",
