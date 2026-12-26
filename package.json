@@ -54,8 +54,8 @@
     "@yarnpkg/core": "4.9.3",
     "build-ts": "21.0.47",
     "lefthook": "2.3.2",
-    "oxlint": "1.97.0",
-    "oxlint-tsgolint": "7.0.2009",
+    "oxlint": "1.98.0",
+    "oxlint-tsgolint": "7.1.2000",
     "semantic-release": "26.0.2"
   }
 }
