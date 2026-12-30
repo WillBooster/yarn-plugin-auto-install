@@ -5,19 +5,29 @@
       "@semantic-release/commit-analyzer",
       {
         "parserOpts": {
-          "headerPattern": "^(\\w*)(?:\\((.*)\\))?!?: (.*)$",
-          "breakingHeaderPattern": "^(\\w*)(?:\\((.*)\\))?!: (.*)$",
+          "headerPattern": "^(\\w*)(?:\\(((?:(?!\\)!?: ).)*)\\))?!?: (.*)$",
+          "breakingHeaderPattern": "^(\\w*)(?:\\(((?:(?!\\)!?: ).)*)\\))?!: (.*)$",
           "noteKeywords": ["BREAKING CHANGE", "BREAKING-CHANGE"],
           "revertPattern": "^(?i:(?:Revert|revert:)\\s\"?([\\s\\S]+?)\"?\\s*This reverts commit (\\w*)\\.)"
-        }
+        },
+        "releaseRules": [
+          {
+            "breaking": true,
+            "release": "major"
+          },
+          {
+            "type": "revert",
+            "release": "patch"
+          }
+        ]
       }
     ],
     [
       "@semantic-release/release-notes-generator",
       {
         "parserOpts": {
-          "headerPattern": "^(\\w*)(?:\\((.*)\\))?!?: (.*)$",
-          "breakingHeaderPattern": "^(\\w*)(?:\\((.*)\\))?!: (.*)$",
+          "headerPattern": "^(\\w*)(?:\\(((?:(?!\\)!?: ).)*)\\))?!?: (.*)$",
+          "breakingHeaderPattern": "^(\\w*)(?:\\(((?:(?!\\)!?: ).)*)\\))?!: (.*)$",
           "noteKeywords": ["BREAKING CHANGE", "BREAKING-CHANGE"],
           "revertPattern": "^(?i:(?:Revert|revert:)\\s\"?([\\s\\S]+?)\"?\\s*This reverts commit (\\w*)\\.)"
         }
