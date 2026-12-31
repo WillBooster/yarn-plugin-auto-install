@@ -33,7 +33,7 @@
         }
       }
     ],
-    "@semantic-release/npm",
+    "@willbooster/wb",
     [
       "@semantic-release/github",
       {
