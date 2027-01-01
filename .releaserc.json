@@ -33,6 +33,12 @@
         }
       }
     ],
+    [
+      "@semantic-release/exec",
+      {
+        "prepareCmd": "scripts/build.sh ${nextRelease.version}"
+      }
+    ],
     "@willbooster/wb",
     [
       "@semantic-release/github",
@@ -46,12 +52,6 @@
         "releasedLabels": false,
         "successCommentCondition": false,
         "failCommentCondition": false
-      }
-    ],
-    [
-      "@semantic-release/exec",
-      {
-        "prepareCmd": "scripts/build.sh ${nextRelease.version}"
       }
     ]
   ]
