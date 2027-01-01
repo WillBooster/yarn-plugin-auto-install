@@ -1,6 +1,10 @@
 /* eslint-disable @typescript-eslint/no-unsafe-assignment, @typescript-eslint/no-unsafe-argument, @typescript-eslint/no-unsafe-call, @typescript-eslint/no-unsafe-member-access, @typescript-eslint/no-unsafe-return */
 
-import type { Hooks, Project } from '@yarnpkg/core';
+/** The part of Yarn's project that this plugin reads. Depending on `@yarnpkg/core` for its types would also lock its vulnerable `tar`. */
+interface Project {
+  cwd: string;
+  workspaces: readonly { cwd: string }[];
+}
 
 export default {
   name: 'plugin-auto-install',
@@ -16,7 +20,7 @@ export default {
     let installing = false;
     let lastHash = '';
 
-    const hooks: Hooks = {
+    const hooks = {
       validateProject(project: Project) {
         installing = true;
         const hash = calcPackageHash(project);
@@ -24,7 +28,7 @@ export default {
 
         writePackageHash(hash, project);
       },
-      afterAllInstalled(project) {
+      afterAllInstalled(project: Project) {
         installing = false;
         const hash = calcPackageHash(project);
         if (hash && hash === readPackageHash(project)) return;
